@@ -1,0 +1,6 @@
+# Rendered previews and intermediate files
+clients/*/out/png/
+clients/*/out/*.pdf
+# Extracted carrier-document text (contains member-level data) never goes in git
+clients/*/source-text/
+__pycache__/
